@@ -1,0 +1,139 @@
+# Author: hoangedu773
+# GitHub: https://github.com/hoangedu773
+# Date: 2025-12-10
+# Description: Git ignore file for Python/ML project
+
+# ========================================
+# Python
+# ========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ========================================
+# Virtual Environments
+# ========================================
+venv/
+env/
+ENV/
+.venv/
+.conda/
+
+# ========================================
+# Jupyter Notebook
+# ========================================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ========================================
+# IDE / Editor
+# ========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# ========================================
+# Data files (quá lớn, không push lên Git)
+# ========================================
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Dataset files
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.webp
+
+# Nhưng giữ lại ảnh demo
+!docs/**/*.jpg
+!docs/**/*.png
+!app/demo_images/*
+
+# ========================================
+# Model weights (quá lớn)
+# ========================================
+*.pt
+*.pth
+*.h5
+*.onnx
+*.weights
+*.pkl
+*.pickle
+outputs/checkpoints/*
+!outputs/checkpoints/.gitkeep
+
+# ========================================
+# Logs & Outputs
+# ========================================
+logs/
+*.log
+outputs/results/*
+!outputs/results/.gitkeep
+runs/
+wandb/
+mlruns/
+
+# ========================================
+# Environment & Secrets
+# ========================================
+.env
+.env.local
+*.env
+config/secrets.yaml
+credentials.json
+
+# ========================================
+# OS generated files
+# ========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ========================================
+# Temporary files
+# ========================================
+*.tmp
+*.temp
+*.bak
+*.cache
+.cache/
+
+# ========================================
+# Compressed files
+# ========================================
+*.zip
+*.tar.gz
+*.rar
+*.7z
